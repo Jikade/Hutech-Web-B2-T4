@@ -1,0 +1,9 @@
+﻿@model WebApplication1.Models.Todo
+
+<h2>Chi tiết công việc</h2>
+
+<p><b>Mã:</b> @Model.Id</p>
+<p><b>Tên:</b> @Model.Name</p>
+<p><b>Hoàn thành:</b> @(Model.IsCompleted ? "Có" : "Chưa")</p>
+
+<a asp-action="Index">Quay trở lại</a>

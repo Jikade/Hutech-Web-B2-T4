@@ -1,0 +1,29 @@
+﻿@model WebApplication1.Models.Todo
+
+<h2>Thêm mới công việc</h2>
+
+<form asp-action="Create">
+    <div>
+        <label>Mã công việc</label>
+        <input asp-for="Id" class="form-control" />
+    </div>
+
+    <div>
+        <label>Tên công việc</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div>
+        <input asp-for="IsCompleted" />
+        <label>Trạng thái hoàn thành</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Tạo mới</button>
+</form>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <p style="color:red">@ViewData.ModelState.Values.First().Errors.First().ErrorMessage</p>
+}
+
+<a asp-action="Index">Quay trở lại</a>

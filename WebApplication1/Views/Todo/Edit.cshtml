@@ -1,0 +1,26 @@
+﻿@model WebApplication1.Models.Todo
+
+<h2>Sửa công việc</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label>Mã công việc</label>
+        <input asp-for="Id" disabled />
+    </div>
+
+    <div>
+        <label>Tên công việc</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <input asp-for="IsCompleted" />
+        <label>Trạng thái hoàn thành</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sửa</button>
+</form>
+
+<a asp-action="Index">Quay trở lại</a>
